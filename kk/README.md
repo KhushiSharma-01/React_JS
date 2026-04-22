@@ -27,3 +27,12 @@ spread opeartor in Js helps to destructure the array
 
 multi counter - ek hi use state se multiple counter
 
+## useEffect hook - It is used to manage all the life cycle methods alone.
+> most of the time used for api fetching 
+
+> useEffect will take two parameters one is callback function and second is array dependency.
+> dependency array empty h page refresh krne pr ek baar chalega
+> If the dependency array is empty then it will mount only once when the page reload for the first time.
+
+> pehle render hoga tab useeffect ke andar jayega
+> pehle render then mount

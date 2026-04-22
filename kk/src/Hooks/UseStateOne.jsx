@@ -1,8 +1,12 @@
-import React, {useState} from 'react'
+import React, {useEffect, useState} from 'react'
 
 const UseStateOne = () => {
   const [count, setCount] = useState(0)
   console.log("count", count)//0
+
+  useEffect(()=>{
+    alert("button clicked");
+  },[count])
 
   function increase(){
     //count=count+1
